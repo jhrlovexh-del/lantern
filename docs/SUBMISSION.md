@@ -17,10 +17,15 @@ Eligibility: students, solo or teams of up to 5. Solo entry.
 | Limitation tested | Yes — NLI memory failure and the pricing-pair miss |
 | Tests | 19/19 unit tests pass, typecheck and production build pass |
 
-Live check on Dec 9: the deployed page loads, the embedder stage completes,
-and the app reaches "Loading the contradiction model". On this test machine
+Live check on Dec 9 (first run): the deployed page loads, the embedder stage
+completes, and the app reaches "Loading the contradiction model". On that run
 (0.4–0.8 GB free RAM) the tab then stalled, which is the documented memory
-limit. A run on a machine with more free memory still needs to be seen.
+limit.
+
+Live check on Dec 9 (second run, 2.2 GB free RAM): the full pipeline completed
+— 18 notes → 3 themes → 3 contradiction pairs → bridges → ask. All four tabs
+(矛盾 / 连线 / 提问 / 孤岛) rendered. EN/中文 switch worked. No console errors.
+This confirms the earlier stall was memory, not a code bug.
 
 ## Form fields (copy from `docs/DEVPOST.md`)
 
